@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Applied+ML+%E2%80%A2+ML+Systems+%E2%80%A2+Quantitative+Development;End-to-End+ML+Pipelines+%26+Statistical+Modeling;Physics-Informed+Features+%26+High-Performance+Data+Systems" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Applied+ML+%E2%80%A2+ML+Systems+%E2%80%A2+Quantitative+Development;End-to-End+ML+Pipelines+%26+Statistical+Modeling;Numerical+Computing+%26+High-Performance+Data+Systems" alt="Typing animation" />
 
 <br /><br />
 
@@ -23,7 +23,7 @@
 
 > **First-year B.Tech (Hons.) CSE student @ RV University, Bengaluru** — focused on turning mathematical rigor and systems thinking into fast, reliable machine learning infrastructure.
 
-I am building toward **Applied Machine Learning**, **ML Systems (MLSys)**, and **Quantitative Development**. My core interest lies in designing rigorous, reproducible modeling workflows—spanning data ingestion, physics-informed feature engineering, statistical modeling, and model evaluation.
+I am building toward **Applied Machine Learning**, **ML Systems (MLSys)**, and **Quantitative Development**. My core interest lies in designing rigorous, reproducible modeling workflows—spanning data ingestion, feature engineering, statistical modeling, and model evaluation.
 
 Alongside applied modeling, I am deepening my foundations in systems programming, numerical computing, and high-performance data systems. I enjoy working close to the intersection of mathematics, algorithms, and production-grade infrastructure to build reliable, low-latency end-to-end ML pipelines.
 
