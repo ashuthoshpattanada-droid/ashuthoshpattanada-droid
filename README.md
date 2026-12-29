@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Applied+ML+%E2%80%A2+ML+Systems+%E2%80%A2+Quantitative+Development;End-to-End+ML+Pipelines+%26+Statistical+Modeling;Numerical+Computing+%26+High-Performance+Data+Systems" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Applied+ML+%E2%80%A2+Backend+%26+Systems+%E2%80%A2+Quantitative+Dev;Next.js+%E2%80%A2+FastAPI+%E2%80%A2+Data+Pipelines;E-Cell+Tech+Club+%40+RV+University%2C+Bengaluru" alt="Typing animation" />
 
 <br /><br />
 
@@ -21,11 +21,11 @@
 
 ## About Me
 
-> **First-year B.Tech (Hons.) CSE student @ RV University, Bengaluru** — focused on turning mathematical rigor and systems thinking into fast, reliable machine learning infrastructure.
+> **First-year B.Tech (Hons.) CSE student @ RV University, Bengaluru** | **E-Cell Tech Club** — building practical software across backend systems, applied ML, and quantitative tooling.
 
-I am building toward **Applied Machine Learning**, **ML Systems (MLSys)**, and **Quantitative Development**. My core interest lies in designing rigorous, reproducible modeling workflows—spanning data ingestion, feature engineering, statistical modeling, and model evaluation.
+I am a first-year B.Tech (Hons.) Computer Science and Engineering student at RV University, Bengaluru, and a member of the **E-Cell Tech Club** at RVU. I have hands-on experience working with backend and web tooling such as **Next.js**, **FastAPI**, **TypeScript**, and relational databases (**PostgreSQL**, **SQLite**), focusing on clean APIs, reliable data flows, and practical software.
 
-Alongside applied modeling, I am deepening my foundations in systems programming, numerical computing, and high-performance data systems. I enjoy working close to the intersection of mathematics, algorithms, and production-grade infrastructure to build reliable, low-latency end-to-end ML pipelines.
+Alongside backend and software development, I am building toward **Applied ML**, **ML Systems**, and **Quantitative Development**—exploring end-to-end modeling workflows, feature engineering, statistical modeling, and high-performance data systems.
 
 <br />
 
@@ -34,16 +34,16 @@ Alongside applied modeling, I am deepening my foundations in systems programming
 <table>
   <thead>
     <tr>
-      <th align="center">Applied ML</th>
-      <th align="center">ML Systems</th>
-      <th align="center">Quantitative Dev</th>
+      <th align="center">Backend &amp; Serving</th>
+      <th align="center">Applied ML &amp; Quant</th>
+      <th align="center">Systems &amp; Community</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">End-to-end ML pipelines<br /><sub>Feature engineering &amp; evaluation</sub></td>
-      <td align="center">High-performance data systems<br /><sub>Serving, tooling &amp; reliability</sub></td>
-      <td align="center">Statistical modeling<br /><sub>Numerical computing &amp; rigor</sub></td>
+      <td align="center">Next.js, FastAPI &amp; APIs<br /><sub>PostgreSQL, SQLite &amp; data flows</sub></td>
+      <td align="center">Modeling &amp; numerical computing<br /><sub>Pipelines, features &amp; evaluation</sub></td>
+      <td align="center">E-Cell Tech Club @ RVU<br /><sub>Tooling, Docker &amp; collaboration</sub></td>
     </tr>
   </tbody>
 </table>
